@@ -1,0 +1,14 @@
+RewriteEngine On
+
+# 301 Redirect to strip .php extension from URL visible in browser
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /([^/]+)\.php\ HTTP [NC]
+RewriteRule ^([^/]+)\.php$ /$1 [R=301,L]
+
+# Route both /ares-de-atuacao and /areas-de-atuacao to the areas-de-atuacao.php file
+RewriteRule ^ares-de-atuacao/?$ areas-de-atuacao.php [NC,L]
+RewriteRule ^areas-de-atuacao/?$ areas-de-atuacao.php [NC,L]
+
+# Internal rewrite to map /filename to filename.php if it exists
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^([^/]+)/?$ $1.php [NC,L]

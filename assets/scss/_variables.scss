@@ -1,0 +1,23 @@
+// Legal Theme SCSS Variables
+$primary: #0f2444;      // Deep Navy Blue (Confidence, Trust, Professionalism)
+$secondary: #c5a059;    // Warm Gold/Bronze (Premium, Prestige, Justice)
+$dark: #071222;         // Very Dark Navy for headers/footers
+$light: #f8f9fa;        // Soft light background
+$body-bg: #ffffff;
+$body-color: #333333;
+
+// Typography (Using premium Google Fonts: Playfair Display for headers, Inter for body)
+$font-family-sans-serif: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+$font-family-serif: 'Playfair Display', Georgia, "Times New Roman", serif;
+
+// Buttons and Cards
+$border-radius: 0.375rem;
+$border-radius-lg: 0.5rem;
+$border-radius-sm: 0.25rem;
+
+// Enable transitions & shadows
+$enable-caret: true;
+$enable-rounded: true;
+$enable-shadows: true;
+$enable-gradients: false;
+$enable-transitions: true;
